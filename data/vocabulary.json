@@ -1,5 +1,241 @@
 [
   {
+    "id": "c7d3445c-6853-4961-a841-301b1b0d7d43",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Frist",
+    "hungarianMeaning": "határidő",
+    "exampleSentence": "",
+    "other": "Fristen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "86dcd429-da11-48a0-ba41-4b819d481353",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Zaun",
+    "hungarianMeaning": "kerítés",
+    "exampleSentence": "",
+    "other": "Zäune",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "f01f660b-d0d2-4cdc-ba31-64ef90c45f13",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Fragebogen",
+    "hungarianMeaning": "kérdőív",
+    "exampleSentence": "",
+    "other": "Fragebögen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "cd7967a9-13b0-4fa0-aa48-17668c19e429",
+    "wordType": "verb",
+    "germanWord": "bitten A um + A",
+    "hungarianMeaning": "kér vkit vmire",
+    "exampleSentence": "",
+    "other": "bat, h. gebeten",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "1e2ab29c-e595-413c-a246-0ff9acacf47d",
+    "wordType": "verb",
+    "germanWord": "vorangehen",
+    "hungarianMeaning": "halad, pl. feladattal",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "903340aa-fc27-4c8e-b917-fa317a6d8928",
+    "wordType": "verb",
+    "germanWord": "anerkennen",
+    "hungarianMeaning": "elismer",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "e7485361-4162-47d2-8a92-edfe81a841b0",
+    "wordType": "verb",
+    "germanWord": "erschweren",
+    "hungarianMeaning": "megnehezít",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "3fb40e99-adb8-4d06-9a21-53441d06daf3",
+    "wordType": "verb",
+    "germanWord": "hinweisen auf + A",
+    "hungarianMeaning": "utal vmire",
+    "exampleSentence": "Ein Mann weist auf das Thema Heizung hin.",
+    "other": "wies hin, h. hingewiesen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "23a9235b-78c0-4201-a2cb-f99c9d041c8d",
+    "wordType": "other",
+    "germanWord": "den Rasen mähen",
+    "hungarianMeaning": "füvet nyír",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "5586e9c4-06b3-49aa-b2fc-e2ede4db2ce6",
+    "wordType": "verb",
+    "germanWord": "ausmachen, ausschalten",
+    "hungarianMeaning": "kikapcsol",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "666abbfc-99db-4568-8700-4339be5a3d8e",
+    "wordType": "verb",
+    "germanWord": "anmachen, einschalten",
+    "hungarianMeaning": "bekapcsol",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "d4e9be80-c450-4581-93d4-ac4af26bb96a",
+    "wordType": "verb",
+    "germanWord": "austauschen",
+    "hungarianMeaning": "kicserél",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "65ab0a4b-d261-4bb6-86c4-f4cd2724e826",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Skandal",
+    "hungarianMeaning": "botrány",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "fbc5b050-681c-43cd-b3a7-59eba73d9124",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Versammlung",
+    "hungarianMeaning": "(lakó)gyűlés, közgyűlés",
+    "exampleSentence": "",
+    "other": "Versammlungen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "f864c9fd-3ff8-460c-a3b6-6e9b50b0ed12",
+    "wordType": "verb",
+    "germanWord": "ansprechen",
+    "hungarianMeaning": "érint témát, szóba hoz",
+    "exampleSentence": "Annika ärgert sich lange darüber, statt das anzusprechen. = Annika sokáig bosszankodik emiatt, ahelyett, hogy foglalkozna vele / szóba hozná / érintené a témát.",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "9992a5ea-9ed2-4611-92e1-b9bc2bea1629",
+    "wordType": "verb",
+    "germanWord": "s. ärgern über + A",
+    "hungarianMeaning": "bosszankodik vmi vmiatt",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "359bf6cd-1f8e-41e2-8d29-538d656c5bfd",
+    "wordType": "verb",
+    "germanWord": "zustimmen + D",
+    "hungarianMeaning": "beleegyezik vmibe, egyetért vmivel",
+    "exampleSentence": "Ich stimme dir zu = egyetértek veled\nEr hat dem Vorschlag zugestimmt. = Egyetértett a javaslattal.",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "60c827d9-218e-4da5-a50d-9cd57898a076",
+    "wordType": "verb",
+    "germanWord": "anbieten",
+    "hungarianMeaning": "kínál, felajánl",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "225aaf4e-469a-48dd-bf22-37bbd7a7b924",
+    "wordType": "verb",
+    "germanWord": "zugeben",
+    "hungarianMeaning": "beismer, bevall",
+    "exampleSentence": "",
+    "other": "gab zu, zugegeben",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "48f704a6-e0a9-44ac-9672-9700e7c156ad",
+    "wordType": "verb",
+    "germanWord": "betragen",
+    "hungarianMeaning": "kitesz összeget",
+    "exampleSentence": "Die Summe beträgt",
+    "other": "(beträgt), betrug, h. betragen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "db3314ee-3ccd-4bd9-8733-654359c359ae",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Betrag",
+    "hungarianMeaning": "összeg",
+    "exampleSentence": "Der Betrag wurde nicht kleiner für die Stromrechnung.",
+    "other": "Beträge",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "1cddb8ca-9be7-4966-bffd-fe747bdbeb32",
+    "wordType": "verb",
+    "germanWord": "abnehmen",
+    "hungarianMeaning": "csökken, fogy",
+    "exampleSentence": "",
+    "other": "nahm ab, abgenommen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
+    "id": "cd976793-f862-4bee-b35d-39c5c0f376f0",
+    "wordType": "verb",
+    "germanWord": "zunehmen",
+    "hungarianMeaning": "növekszik, hízás",
+    "exampleSentence": "",
+    "other": "nahm zu, zugenommen",
+    "date": "2026-12-09",
+    "learned": false
+  },
+  {
     "id": "4019f75b-00e6-40d2-9257-69530234a05d",
     "wordType": "verb",
     "germanWord": "anmachen",
@@ -14,7 +250,7 @@
     "wordType": "verb",
     "germanWord": "vorziehen",
     "hungarianMeaning": "előnyben részesít",
-    "exampleSentence": "",
+    "exampleSentence": "Tom hat die zweite Lösung vorgezogen.",
     "other": "",
     "date": "2026-11-23",
     "learned": false
@@ -53,7 +289,7 @@
   {
     "id": "a6af6ea9-5093-4033-8b12-2804eb649ed4",
     "wordType": "verb",
-    "germanWord": "s. bemühen um",
+    "germanWord": "s. bemühen um + A",
     "hungarianMeaning": "fáradozni vmin",
     "exampleSentence": "",
     "other": "",
