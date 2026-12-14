@@ -1,5 +1,277 @@
 [
   {
+    "id": "47325821-5798-4eef-9086-d0b08e85fbde",
+    "wordType": "verb",
+    "germanWord": "zunehmend",
+    "hungarianMeaning": "növekvő",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "c5154dea-41ce-4dc0-ba1d-55d2863104f8",
+    "wordType": "other",
+    "germanWord": "gemeinschaftlich",
+    "hungarianMeaning": "közösen, együttesen",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "b6ea8821-1ecc-4a2e-9692-a5a9a1b79f27",
+    "wordType": "verb",
+    "germanWord": "befürworten",
+    "hungarianMeaning": "támogat, javasol",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "aeef650e-0b8c-45ab-a2f9-f55a28e112fc",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Vielfalt",
+    "hungarianMeaning": "változatosság, sokszínűség",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "cd5816fb-d54d-4910-806b-bd0e8cd24ae9",
+    "wordType": "noun",
+    "article": "das",
+    "germanWord": "Abgas",
+    "hungarianMeaning": "kipufogógáz",
+    "exampleSentence": "",
+    "other": "Abgase",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "839f0af5-e32b-46a2-b911-3b1478d8b503",
+    "wordType": "other",
+    "germanWord": "abseits von + D",
+    "hungarianMeaning": "távol vmitől",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "4b080c6a-5058-407a-9898-e96bc5c0b16f",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Nachfrage",
+    "hungarianMeaning": "kereslet",
+    "exampleSentence": "",
+    "other": "Nachfragen",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "3cd71dcd-e512-4623-b2a9-29b982344946",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Fleischer",
+    "hungarianMeaning": "hentes",
+    "exampleSentence": "",
+    "other": "Fleischer",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "aae07e6c-d074-46fc-aea3-e42977fbc0b2",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Metzgerei",
+    "hungarianMeaning": "hentes bolt",
+    "exampleSentence": "",
+    "other": "Metzgereien",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "909c924e-ccdc-4cdd-9715-06b31aae0262",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Rollstuhlfahrer",
+    "hungarianMeaning": "kerekesszékes ember",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "52d6f01b-a7b2-4c64-84bf-f7180a5408bc",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Tischlerei",
+    "hungarianMeaning": "asztalosműhely",
+    "exampleSentence": "",
+    "other": "Tischlereien",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "c1daf85a-6228-40c8-a971-88fb7080d4b3",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Schuppen",
+    "hungarianMeaning": "fészer, pajta, sufni",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "a6bb5e0c-3d6d-49a3-b9d7-4a5b6f4811ed",
+    "wordType": "other",
+    "germanWord": "nebenan",
+    "hungarianMeaning": "mellette, a szomszédban",
+    "exampleSentence": "Nebenan wohnt \"Oma Anne\". A szomszédban lakik Anne Nagyi.",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "43f24919-0ce8-41dc-bc26-e78ecc5b935b",
+    "wordType": "other",
+    "germanWord": "allmählich",
+    "hungarianMeaning": "fokozatosan, lassacskán",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "ad7097b0-d7d6-426b-8cf2-489e383d2e2a",
+    "wordType": "verb",
+    "germanWord": "festlegen",
+    "hungarianMeaning": "meghatároz, megállapít",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "0eeacf6c-31b2-42aa-96ea-5b4ac6e622c7",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Einzelheit",
+    "hungarianMeaning": "részlet",
+    "exampleSentence": "",
+    "other": "Einzelheiten",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "636611b9-ff22-4b03-b028-c67d90a0c7f9",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Brunnen",
+    "hungarianMeaning": "kút",
+    "exampleSentence": "",
+    "other": "Brunnen",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "f58413a1-f89f-453b-8897-6d321b9812cd",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Gutshof",
+    "hungarianMeaning": "birtos, tanya",
+    "exampleSentence": "",
+    "other": "Gutshöfe",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "59434c5d-1fbe-4a0f-9823-a32c86fef0e8",
+    "wordType": "other",
+    "germanWord": "bereit sein",
+    "hungarianMeaning": "készen áll vmire, hajlandó vmire",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "94e3636c-0fc5-499c-804f-d1ef4e5cd208",
+    "wordType": "verb",
+    "germanWord": "verwirklichen",
+    "hungarianMeaning": "megvalósít",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "81f4c91d-72a5-4c14-b534-433eccdfe3e9",
+    "wordType": "verb",
+    "germanWord": "s. zusammenschließen",
+    "hungarianMeaning": "összefogni",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "f282e97e-2504-4f6f-adf9-38564a2e0fed",
+    "wordType": "verb",
+    "germanWord": "s. umschauen",
+    "hungarianMeaning": "körbenéz",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "2bd028a1-49a8-48e5-88be-756808c2df1f",
+    "wordType": "other",
+    "germanWord": "jetzt der Reihe nach",
+    "hungarianMeaning": "menjünk sorjában",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "04113ab1-4e7a-4e5a-b2bc-c7360546b52f",
+    "wordType": "verb",
+    "germanWord": "überwinden",
+    "hungarianMeaning": "legyőz, leküzd (akadályokat)",
+    "exampleSentence": "",
+    "other": "überwand, h. überwunden",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "dc5fae9b-d358-47ef-a866-296a8038deab",
+    "wordType": "noun",
+    "article": "das",
+    "germanWord": "Hindernis",
+    "hungarianMeaning": "akadály",
+    "exampleSentence": "",
+    "other": "Hindernisse",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
+    "id": "a5be370a-aa25-4ae6-bf63-d5208adc7cd4",
+    "wordType": "verb",
+    "germanWord": "anzünden",
+    "hungarianMeaning": "meggyújt (cigit, papírt, stb.)",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-14",
+    "learned": false
+  },
+  {
     "id": "c7d3445c-6853-4961-a841-301b1b0d7d43",
     "wordType": "noun",
     "article": "die",
