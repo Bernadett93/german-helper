@@ -1,5 +1,237 @@
 [
   {
+    "id": "47cf75f8-0971-4324-a07d-8be1fd688647",
+    "wordType": "noun",
+    "article": "das",
+    "germanWord": "Solarpanel",
+    "hungarianMeaning": "napelem",
+    "exampleSentence": "",
+    "other": "Solarpanele",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "8199798e-6c19-4093-94b9-a9a9cde9da71",
+    "wordType": "verb",
+    "germanWord": "herstellen",
+    "hungarianMeaning": "gyárt, készít",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "9c7c0893-6ad8-49fe-a4b4-ff16b11f6a85",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Herstellung",
+    "hungarianMeaning": "előállítás, készítés",
+    "exampleSentence": "",
+    "other": "Herstellungen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "6650042b-1f5d-4113-94ac-f92deaa35bf4",
+    "wordType": "other",
+    "germanWord": "stöckig",
+    "hungarianMeaning": "emeletes",
+    "exampleSentence": "20 stöckige Häuser = 20 emeletes házak",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "29f4a14a-2e23-46ef-96bc-e4630d8ba71e",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Zusammenbruch",
+    "hungarianMeaning": "összeomlás",
+    "exampleSentence": "",
+    "other": "Zusammenbrüche",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "89bb17b1-b1e8-4ac1-ba45-71dfdbd8b1a2",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Menschheit",
+    "hungarianMeaning": "emberiség",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "b582883f-f536-4b98-928d-77fa6b8fa69c",
+    "wordType": "other",
+    "germanWord": "aus der Seele sprechen",
+    "hungarianMeaning": "szívből szólva",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "9fd407ca-8176-469f-a754-eade09b30edb",
+    "wordType": "noun",
+    "article": "das",
+    "germanWord": "Seniorenheim",
+    "hungarianMeaning": "idősek otthona",
+    "exampleSentence": "",
+    "other": "Seniorenheime",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "5bfee7f3-5e00-4c84-b65e-e40c2ba0b46f",
+    "wordType": "noun",
+    "article": "das",
+    "germanWord": "Pflegeheim",
+    "hungarianMeaning": "gondozóotthon",
+    "exampleSentence": "",
+    "other": "Pflegeheime",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "6b2b35d6-6571-4750-a87e-ac8809321e87",
+    "wordType": "noun",
+    "article": "der",
+    "germanWord": "Krankenpfleger",
+    "hungarianMeaning": "betegápoló",
+    "exampleSentence": "",
+    "other": "Krankenpfleger",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "74e925f2-4e2a-4d05-a0b1-13f2cb65d627",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Prüfung",
+    "hungarianMeaning": "vizsga",
+    "exampleSentence": "Vizsga, teszt, formális ellenőrzés. Iskolai vizsgákra, szakmai vizsgákra, műszaki tesztekre, megfelelőségi vizsgálatokra.\nIch habe morgen eine Deutschprüfung. = Holnap németvizsgám lesz.\nDie Prüfung der Sicherheitsanforderungen ist abgeschlossen. = A biztonsági követelmények ellenőrzése befejeződött.",
+    "other": "Prüfungen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "250b076e-75f1-4363-a980-24e4b4890a90",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Überprüfung",
+    "hungarianMeaning": "vizsgálat",
+    "exampleSentence": "Ellenőrizni szeretnénk, hogy valami helyes-e, megfelelően működik-e, vagy megfelel-e az elvárásoknak. Ez gyakori IT környezetben.\nIch habe eine Überprüfung der Konfiguration durchgeführt. = Elvégeztem a konfiguráció ellenőrzését.\nKulcsszó: kontrollieren = ellenőrizni",
+    "other": "Überprüfungen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "64d66aad-bdbd-4af9-a0a2-14dbff140dfb",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Untersuchung",
+    "hungarianMeaning": "vizsgálat",
+    "exampleSentence": "Der Arzt hat eine gründliche Untersuchung durchgeführt. = Az orvos alapos vizsgálatot végzett.\nDie Ursache des Problems wird noch untersucht. = A probléma okát még vizsgálják.\nWir müssen eine genauere Untersuchung durchführen, um die Fehlerursache zu finden. = Részletesebb vizsgálatot kell végeznünk, hogy megtaláljuk a hiba okát.\n\nKulcsszó: Ursachen finden = okok találása",
+    "other": "Untersuchungen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "fd9a4dae-8872-4a88-aa8c-be6302d6d220",
+    "wordType": "verb",
+    "germanWord": "bestätigen + A",
+    "hungarianMeaning": "megerősít",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "21778691-353e-4b39-9279-28bf3b39f55d",
+    "wordType": "verb",
+    "germanWord": "ergreifen",
+    "hungarianMeaning": "megfog, megragad, nyúl",
+    "exampleSentence": "",
+    "other": "ergriff, h. ergriffen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "74dc8087-5605-4af9-8b87-3bfd65bcf6f7",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Maßnahme",
+    "hungarianMeaning": "intézkedés, eljárás",
+    "exampleSentence": "",
+    "other": "Maßnahmen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "11fd6c9e-6b6d-4d53-9dc2-e41cb3752939",
+    "wordType": "other",
+    "germanWord": "Maßnahmen ergreifen",
+    "hungarianMeaning": "intézkedéseket tesz",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "f8ccb5d1-a123-42f5-bead-0820b4bf6bae",
+    "wordType": "other",
+    "germanWord": "eine Hypothese überprüfen",
+    "hungarianMeaning": "hipotézist ellenőriz",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "9ae62b6c-c3d2-4449-a622-b0f29a1ef8a4",
+    "wordType": "other",
+    "germanWord": "eine Studie durchführen",
+    "hungarianMeaning": "tanulmányt végezni",
+    "exampleSentence": "",
+    "other": "",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "8987821e-babb-432d-b27d-fb1ee3f498ce",
+    "wordType": "verb",
+    "germanWord": "schaffen",
+    "hungarianMeaning": "teremt, alkot",
+    "exampleSentence": "",
+    "other": "schuf, h. geschaffen",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "12568818-4448-423e-9648-8ed69333defc",
+    "wordType": "verb",
+    "germanWord": "schaffen",
+    "hungarianMeaning": "vmi sikerül",
+    "exampleSentence": "",
+    "other": "schaffte, h. geschafft",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
+    "id": "0b73504f-1ae8-48d8-90ea-26b9286b1ea8",
+    "wordType": "noun",
+    "article": "die",
+    "germanWord": "Fabrik",
+    "hungarianMeaning": "gyár",
+    "exampleSentence": "",
+    "other": "Fabriken",
+    "date": "2026-12-16",
+    "learned": false
+  },
+  {
     "id": "47325821-5798-4eef-9086-d0b08e85fbde",
     "wordType": "verb",
     "germanWord": "zunehmend",
